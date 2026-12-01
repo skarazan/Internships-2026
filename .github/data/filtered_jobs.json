@@ -1,5 +1,37 @@
 [
   {
+    "employer_name": "Wex",
+    "job_title": "Software Engineer Intern",
+    "job_location": "Georgia - Remote",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
+    "employer_name": "Member Solutions",
+    "job_title": "Software Engineer - Intern",
+    "job_location": "Remote - USA",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55584?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55584?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
+    "employer_name": "CACI",
+    "job_title": "Software Development/Engineer Intern - Summer 2027",
+    "job_location": "Remote",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-caci-external-332894?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-caci-external-332894?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
+    "employer_name": "Gusto",
+    "job_title": "Software Engineer Internship (Summer 2027)",
+    "job_location": "New York, NY - Hybrid",
+    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-gusto-8415853?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/greenhouse-gusto-8415853?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
     "employer_name": "Coinbase",
     "job_title": "Security Engineer Intern",
     "job_location": "Hybrid - New York, NY",
@@ -16,27 +48,11 @@
     "section": "Software Engineering"
   },
   {
-    "employer_name": "CACI",
-    "job_title": "Software Development Intern - Summer 2027",
-    "job_location": "Remote",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-caci-external-335425?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-caci-external-335425?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
     "employer_name": "Oscar Health",
     "job_title": "Software Engineering Intern",
     "job_location": "New York, New York, United States",
     "job_apply_link": "https://zapply.jobs/l/d/greenhouse-oscar-8407472?s=gh-internships-2027",
     "job_id": "https://zapply.jobs/l/d/greenhouse-oscar-8407472?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "Leidos",
-    "job_title": "SharePoint & Systems Engineering Intern",
-    "job_location": "6314 Remote/Teleworker US",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00197543?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00197543?s=gh-internships-2027",
     "section": "Software Engineering"
   },
   {
@@ -85,14 +101,6 @@
     "job_location": "New York, New York",
     "job_apply_link": "https://zapply.jobs/l/d/workday-tmobile-external-REQ382847?s=gh-internships-2027",
     "job_id": "https://zapply.jobs/l/d/workday-tmobile-external-REQ382847?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "S&P Global",
-    "job_title": "Summer Intern, Client Services, Equity Analytics Products",
-    "job_location": "New York, NY",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-spgi-spgi-careers-332606?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-spgi-spgi-careers-332606?s=gh-internships-2027",
     "section": "Data Science & AI"
   },
   {
