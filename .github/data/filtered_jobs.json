@@ -1,10 +1,18 @@
 [
   {
-    "employer_name": "Wex",
-    "job_title": "Software Engineer Intern",
-    "job_location": "Georgia - Remote",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-internships-2027",
+    "employer_name": "Leidos",
+    "job_title": "Software Engineering & AI Intern",
+    "job_location": "6314 RemoteTeleworker US",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00196220?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00196220?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
+    "employer_name": "Gusto",
+    "job_title": "Software Engineer Internship (Summer 2027)",
+    "job_location": "New York, NY - Hybrid",
+    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-gusto-8415853?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/greenhouse-gusto-8415853?s=gh-internships-2027",
     "section": "Software Engineering"
   },
   {
@@ -24,36 +32,12 @@
     "section": "Software Engineering"
   },
   {
-    "employer_name": "Gusto",
-    "job_title": "Software Engineer Internship (Summer 2027)",
-    "job_location": "New York, NY - Hybrid",
-    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-gusto-8415853?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/greenhouse-gusto-8415853?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "Coinbase",
-    "job_title": "Security Engineer Intern",
-    "job_location": "Hybrid - New York, NY",
-    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-coinbase-8415869?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/greenhouse-coinbase-8415869?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "Dandy",
-    "job_title": "Summer 2027 Internship - Software Engineering Intern",
-    "job_location": "USA - New York NY",
-    "job_apply_link": "https://zapply.jobs/l/d/ashby-dandy-d43558e9-8e51-4980-b00d-39275063f099?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/ashby-dandy-d43558e9-8e51-4980-b00d-39275063f099?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "Oscar Health",
-    "job_title": "Software Engineering Intern",
-    "job_location": "New York, New York, United States",
-    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-oscar-8407472?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/greenhouse-oscar-8407472?s=gh-internships-2027",
-    "section": "Software Engineering"
+    "employer_name": "Seven Research",
+    "job_title": "Machine Learning Engineer - Summer Intern",
+    "job_location": "New York",
+    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008?s=gh-internships-2027",
+    "section": "Data Science & AI"
   },
   {
     "employer_name": "Bristol Myers Squibb",
@@ -72,51 +56,11 @@
     "section": "Data Science & AI"
   },
   {
-    "employer_name": "BlackRock",
-    "job_title": "2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - New York",
-    "job_location": "New York, NY",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-blackrock-blackrock-professional-R266477?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-blackrock-blackrock-professional-R266477?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "CME Group",
-    "job_title": "Quantitative Data & AI Analytics Intern - Year Round",
-    "job_location": "New York",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
     "employer_name": "Leidos",
     "job_title": "Business Systems AI Intern",
     "job_location": "6314 Remote/Teleworker US",
     "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00193770?s=gh-internships-2027",
     "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00193770?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "T-Mobile",
-    "job_title": "Summer 2027 Business Intelligence Analyst Internship",
-    "job_location": "New York, New York",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-tmobile-external-REQ382847?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-tmobile-external-REQ382847?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "Amgen",
-    "job_title": "Grad Intern - Product Quality / Global Chemistry Manufacturing & Controls Statistician (Summer 2027)",
-    "job_location": "United States - Remote",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-amgen-careers-R-261900?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-amgen-careers-R-261900?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "Amgen",
-    "job_title": "Grad Intern \u2013 AI-Enabled Knowledge Graphs for Patient Journey Analytics (Summer 2027)",
-    "job_location": "United States - Remote",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-amgen-careers-R-260625?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-amgen-careers-R-260625?s=gh-internships-2027",
     "section": "Data Science & AI"
   }
 ]
