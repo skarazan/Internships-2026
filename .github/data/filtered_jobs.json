@@ -1,18 +1,10 @@
 [
   {
-    "employer_name": "Leidos",
-    "job_title": "Software Engineering & AI Intern",
-    "job_location": "6314 RemoteTeleworker US",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00196220?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00196220?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "Gusto",
-    "job_title": "Software Engineer Internship (Summer 2027)",
-    "job_location": "New York, NY - Hybrid",
-    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-gusto-8415853?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/greenhouse-gusto-8415853?s=gh-internships-2027",
+    "employer_name": "iCapital Network",
+    "job_title": "Quality Assurance - Summer 2027 Intern",
+    "job_location": "New York, New York, United States",
+    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958724002?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958724002?s=gh-internships-2027",
     "section": "Software Engineering"
   },
   {
@@ -24,12 +16,12 @@
     "section": "Software Engineering"
   },
   {
-    "employer_name": "CACI",
-    "job_title": "Software Development/Engineer Intern - Summer 2027",
-    "job_location": "Remote",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-caci-external-332894?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-caci-external-332894?s=gh-internships-2027",
-    "section": "Software Engineering"
+    "employer_name": "iCapital Network",
+    "job_title": "Data Governance, Engineering and Analytics - Summer 2027 Intern",
+    "job_location": "New York, New York, United States",
+    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958773002?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958773002?s=gh-internships-2027",
+    "section": "Data Science & AI"
   },
   {
     "employer_name": "Seven Research",
@@ -40,27 +32,19 @@
     "section": "Data Science & AI"
   },
   {
-    "employer_name": "Bristol Myers Squibb",
-    "job_title": "Data Science Intern (Undergrad)-Summer 2027",
-    "job_location": "Remote - United States - US",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608665?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608665?s=gh-internships-2027",
+    "employer_name": "CME Group",
+    "job_title": "Quantitative Data & AI Analytics Intern - Year Round",
+    "job_location": "New York",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061?s=gh-internships-2027",
     "section": "Data Science & AI"
   },
   {
-    "employer_name": "GlobalFoundries",
-    "job_title": "AI/ML Analytics Intern, Digital Manufacturing (Summer 2027)",
-    "job_location": "USA - New York - Malta",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604570?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604570?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "Leidos",
-    "job_title": "Business Systems AI Intern",
-    "job_location": "6314 Remote/Teleworker US",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00193770?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00193770?s=gh-internships-2027",
+    "employer_name": "Amgen",
+    "job_title": "Grad Intern - Product Quality / Global Chemistry Manufacturing & Controls Statistician (Summer 2027)",
+    "job_location": "United States - Remote",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-amgen-careers-R-261900?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-amgen-careers-R-261900?s=gh-internships-2027",
     "section": "Data Science & AI"
   }
 ]
