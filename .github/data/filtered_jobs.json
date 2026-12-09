@@ -1,18 +1,18 @@
 [
   {
+    "employer_name": "Mercury",
+    "job_title": "Software Engineering Intern - Summer 2027",
+    "job_location": "New York, NY or San Francisco, CA",
+    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-mercury-6284031004?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/greenhouse-mercury-6284031004?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
     "employer_name": "iCapital Network",
     "job_title": "Quality Assurance - Summer 2027 Intern",
     "job_location": "New York, New York, United States",
     "job_apply_link": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958724002?s=gh-internships-2027",
     "job_id": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958724002?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "Member Solutions",
-    "job_title": "Software Engineer - Intern",
-    "job_location": "Remote - USA",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55584?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55584?s=gh-internships-2027",
     "section": "Software Engineering"
   },
   {
@@ -37,14 +37,6 @@
     "job_location": "New York",
     "job_apply_link": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061?s=gh-internships-2027",
     "job_id": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "Amgen",
-    "job_title": "Grad Intern - Product Quality / Global Chemistry Manufacturing & Controls Statistician (Summer 2027)",
-    "job_location": "United States - Remote",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-amgen-careers-R-261900?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-amgen-careers-R-261900?s=gh-internships-2027",
     "section": "Data Science & AI"
   }
 ]
