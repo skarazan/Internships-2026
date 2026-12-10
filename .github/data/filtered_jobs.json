@@ -1,5 +1,21 @@
 [
   {
+    "employer_name": "Zebra",
+    "job_title": "2027 Summer Internship (US) - Software Engineer",
+    "job_location": "Holtsville, New York",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103626?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103626?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
+    "employer_name": "General Motors",
+    "job_title": "2027 Co-Op Student \u2013 Manufacturing Quality Engineer",
+    "job_location": "Rochester, New York, United",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619309?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619309?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
     "employer_name": "Mercury",
     "job_title": "Software Engineering Intern - Summer 2027",
     "job_location": "New York, NY or San Francisco, CA",
@@ -16,6 +32,14 @@
     "section": "Software Engineering"
   },
   {
+    "employer_name": "Leidos",
+    "job_title": "Business Systems AI Intern",
+    "job_location": "6314 Remote/Teleworker US",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00193327?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00193327?s=gh-internships-2027",
+    "section": "Data Science & AI"
+  },
+  {
     "employer_name": "iCapital Network",
     "job_title": "Data Governance, Engineering and Analytics - Summer 2027 Intern",
     "job_location": "New York, New York, United States",
@@ -29,14 +53,6 @@
     "job_location": "New York",
     "job_apply_link": "https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008?s=gh-internships-2027",
     "job_id": "https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "CME Group",
-    "job_title": "Quantitative Data & AI Analytics Intern - Year Round",
-    "job_location": "New York",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061?s=gh-internships-2027",
     "section": "Data Science & AI"
   }
 ]
