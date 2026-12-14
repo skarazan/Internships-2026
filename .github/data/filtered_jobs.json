@@ -1,10 +1,18 @@
 [
   {
-    "employer_name": "Zebra",
-    "job_title": "2027 Summer Internship (US) - Software Engineer",
-    "job_location": "Holtsville, New York",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103626?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103626?s=gh-internships-2027",
+    "employer_name": "Rescale",
+    "job_title": "Intern - Software Engineer, Agent Platform",
+    "job_location": "Remote (United States)",
+    "job_apply_link": "https://zapply.jobs/l/d/ashby-rescale-e8cc3cce-efc0-4d25-82a1-da198842248f?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/ashby-rescale-e8cc3cce-efc0-4d25-82a1-da198842248f?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
+    "employer_name": "The Clearing House",
+    "job_title": "Intern, Technology DevOps",
+    "job_location": "New York Lower Manhattan",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-theclearinghouse-theclearinghouse-JR100248?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-theclearinghouse-theclearinghouse-JR100248?s=gh-internships-2027",
     "section": "Software Engineering"
   },
   {
@@ -35,8 +43,24 @@
     "employer_name": "Leidos",
     "job_title": "Business Systems AI Intern",
     "job_location": "6314 Remote/Teleworker US",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00193327?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00193327?s=gh-internships-2027",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00199002?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00199002?s=gh-internships-2027",
+    "section": "Data Science & AI"
+  },
+  {
+    "employer_name": "Leidos",
+    "job_title": "Business Systems AI Intern",
+    "job_location": "6314 Remote/Teleworker US",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00199000?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00199000?s=gh-internships-2027",
+    "section": "Data Science & AI"
+  },
+  {
+    "employer_name": "Leidos",
+    "job_title": "Business Systems AI Intern",
+    "job_location": "6314 Remote/Teleworker US",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00199001?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00199001?s=gh-internships-2027",
     "section": "Data Science & AI"
   },
   {
