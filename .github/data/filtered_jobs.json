@@ -1,10 +1,18 @@
 [
   {
-    "employer_name": "Rescale",
-    "job_title": "Intern - Software Engineer, Agent Platform",
-    "job_location": "Remote (United States)",
-    "job_apply_link": "https://zapply.jobs/l/d/ashby-rescale-e8cc3cce-efc0-4d25-82a1-da198842248f?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/ashby-rescale-e8cc3cce-efc0-4d25-82a1-da198842248f?s=gh-internships-2027",
+    "employer_name": "Motorola Solutions",
+    "job_title": "Software Development Intern - Summer 2027 Internship",
+    "job_location": "Utah Remote Work",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70446?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70446?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
+    "employer_name": "CACI",
+    "job_title": "Software Development/Engineer Intern - Summer 2027",
+    "job_location": "Remote",
+    "job_apply_link": "https://zapply.jobs/l/d/workday-caci-external-334752?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/workday-caci-external-334752?s=gh-internships-2027",
     "section": "Software Engineering"
   },
   {
@@ -16,6 +24,14 @@
     "section": "Software Engineering"
   },
   {
+    "employer_name": "Rescale",
+    "job_title": "Intern - Software Engineer, Agent Platform",
+    "job_location": "Remote (United States)",
+    "job_apply_link": "https://zapply.jobs/l/d/ashby-rescale-e8cc3cce-efc0-4d25-82a1-da198842248f?s=gh-internships-2027",
+    "job_id": "https://zapply.jobs/l/d/ashby-rescale-e8cc3cce-efc0-4d25-82a1-da198842248f?s=gh-internships-2027",
+    "section": "Software Engineering"
+  },
+  {
     "employer_name": "General Motors",
     "job_title": "2027 Co-Op Student \u2013 Manufacturing Quality Engineer",
     "job_location": "Rochester, New York, United",
@@ -24,43 +40,11 @@
     "section": "Software Engineering"
   },
   {
-    "employer_name": "Mercury",
-    "job_title": "Software Engineering Intern - Summer 2027",
-    "job_location": "New York, NY or San Francisco, CA",
-    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-mercury-6284031004?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/greenhouse-mercury-6284031004?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "iCapital Network",
-    "job_title": "Quality Assurance - Summer 2027 Intern",
-    "job_location": "New York, New York, United States",
-    "job_apply_link": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958724002?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958724002?s=gh-internships-2027",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "Leidos",
-    "job_title": "Business Systems AI Intern",
-    "job_location": "6314 Remote/Teleworker US",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00199002?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00199002?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
     "employer_name": "Leidos",
     "job_title": "Business Systems AI Intern",
     "job_location": "6314 Remote/Teleworker US",
     "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00199000?s=gh-internships-2027",
     "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00199000?s=gh-internships-2027",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "Leidos",
-    "job_title": "Business Systems AI Intern",
-    "job_location": "6314 Remote/Teleworker US",
-    "job_apply_link": "https://zapply.jobs/l/d/workday-leidos-external-R-00199001?s=gh-internships-2027",
-    "job_id": "https://zapply.jobs/l/d/workday-leidos-external-R-00199001?s=gh-internships-2027",
     "section": "Data Science & AI"
   },
   {
