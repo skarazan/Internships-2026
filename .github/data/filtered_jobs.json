@@ -8,6 +8,14 @@
     "section": "Software Engineering"
   },
   {
+    "employer_name": "Braze",
+    "job_title": "Application Security Intern",
+    "job_location": "New York City",
+    "job_apply_link": "https://job-boards.greenhouse.io/braze/jobs/8494675?utm_source=zapply",
+    "job_id": "https://job-boards.greenhouse.io/braze/jobs/8494675?utm_source=zapply",
+    "section": "Software Engineering"
+  },
+  {
     "employer_name": "The New York Times",
     "job_title": "Cybersecurity Intern",
     "job_location": "New York, NY",
@@ -24,20 +32,12 @@
     "section": "Software Engineering"
   },
   {
-    "employer_name": "Rescale",
-    "job_title": "Intern - Software Engineer, Agent Platform",
-    "job_location": "Remote (United States)",
-    "job_apply_link": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f?utm_source=zapply",
-    "job_id": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f?utm_source=zapply",
-    "section": "Software Engineering"
-  },
-  {
-    "employer_name": "The Clearing House",
-    "job_title": "Intern, Technology DevOps",
-    "job_location": "New York Lower Manhattan",
-    "job_apply_link": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248?utm_source=zapply",
-    "job_id": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248?utm_source=zapply",
-    "section": "Software Engineering"
+    "employer_name": "Biogen",
+    "job_title": "Intern, Real World Data Analytics",
+    "job_location": "Remote, USA",
+    "job_apply_link": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply",
+    "job_id": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply",
+    "section": "Data Science & AI"
   },
   {
     "employer_name": "Leidos",
@@ -45,14 +45,6 @@
     "job_location": "6314 Remote/Teleworker US",
     "job_apply_link": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000?utm_source=zapply",
     "job_id": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000?utm_source=zapply",
-    "section": "Data Science & AI"
-  },
-  {
-    "employer_name": "iCapital Network",
-    "job_title": "Data Governance, Engineering and Analytics - Summer 2027 Intern",
-    "job_location": "New York, New York, United States",
-    "job_apply_link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002?utm_source=zapply",
-    "job_id": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002?utm_source=zapply",
     "section": "Data Science & AI"
   }
 ]
